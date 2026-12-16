@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Excluir sessões",
+    "description": "Adiciona a ação «Excluir sessão…» a cada menu de sessão da barra lateral. Após confirmação explícita, remove permanentemente as mensagens, resultados de ferramentas e arquivos da sessão, sua participação no espaço de trabalho, projeções em cache, arquivos de transbordo, saídas do Office da sessão e anexos não referenciados por outra sessão. As sessões de subagentes também são excluídas. A ação é apenas para usuários."
+  }
+}

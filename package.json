@@ -1,0 +1,60 @@
+{
+  "name": "dsh-session-deletion",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Adds confirmed single and batch session deletion, optional attachment cleanup, and unused-attachment cleanup to DeepSeek Harness.",
+  "license": "MIT",
+  "author": "zoglmk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zoglmk/dsh-session-deletion.git"
+  },
+  "homepage": "https://github.com/zoglmk/dsh-session-deletion#readme",
+  "bugs": {
+    "url": "https://github.com/zoglmk/dsh-session-deletion/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session-deletion",
+    "attachments"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "session-deletion.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "COMPATIBILITY.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

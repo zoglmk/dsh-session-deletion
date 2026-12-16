@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Suppression de sessions",
+    "description": "Ajoute l’action « Supprimer la session… » à chaque menu de session de la barre latérale. Après confirmation explicite, elle supprime définitivement les messages, résultats d’outils et fichiers de cette session, son appartenance à l’espace de travail, ses projections en cache, ses fichiers de débordement, ses sorties Office et les pièces jointes non référencées par une autre session. Les sessions de sous-agents sont également supprimées. L’action est réservée aux utilisateurs."
+  }
+}

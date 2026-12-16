@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session deletion",
+    "description": "Adds Delete session… and Batch delete sessions… to sidebar session menus and the session header menu, plus Batch delete sessions… and Clean unused attachments… in the sidebar More menu. Batch mode lets you filter, tick any sessions (including Ungrouped sessions), select all visible or only ungrouped ones, and confirms before deleting them. After confirmation it permanently removes each session's log, tool results, workspace entry, cached projections, spill files, session-owned Office outputs, and (when checked) unreferenced attachments; subagent sessions are included. Unused-attachment cleanup scans all session logs, skips files newer than 24 hours and asks before deleting. Project files in the workspace are untouched, scheduled tasks are not deleted, and actions are user-only."
+  }
+}

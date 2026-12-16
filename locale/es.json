@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Eliminar sesiones",
+    "description": "Añade la acción «Eliminar sesión…» a cada menú de sesión de la barra lateral. Tras una confirmación explícita, elimina permanentemente los mensajes, resultados de herramientas y archivos de esa sesión, su pertenencia al espacio de trabajo, las proyecciones en caché, los archivos desbordados, las salidas de Office propias de la sesión y los adjuntos no referenciados por otra sesión. También elimina sus sesiones de subagentes. La acción es solo para el usuario."
+  }
+}

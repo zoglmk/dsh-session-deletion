@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sitzungen löschen",
+    "description": "Fügt jedem Sitzungsmenü in der Seitenleiste die Aktion „Sitzung löschen…“ hinzu. Nach ausdrücklicher Bestätigung entfernt sie dauerhaft die Nachrichten, Werkzeugergebnisse und Dateien der Sitzung, ihre Arbeitsbereichszugehörigkeit, cached Projektionen, Auslagerungsdateien, sitzungseigene Office-Ausgaben und nicht anderweitig referenzierte Anhänge. Untergeordnete Agent-Sitzungen werden mitgelöscht; die Aktion ist nur für Benutzer sichtbar."
+  }
+}
