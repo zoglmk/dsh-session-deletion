@@ -1,5 +1,5 @@
 /**
- * Browser half of @local/dsh-session-deletion.
+ * Browser half of dsh-session-deletion.
  *
  * Adds a destructive item to each sidebar session context menu, asks for an
  * explicit confirmation in a theme-aware dialog, then calls the owner-only
@@ -7,7 +7,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: '@local/dsh-session-deletion',
+  id: 'dsh-session-deletion',
   factory(require) {
     const React = require('react')
     const ReactDOM = require('react-dom')

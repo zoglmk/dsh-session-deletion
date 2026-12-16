@@ -1,5 +1,5 @@
 /**
- * Session deletion core for @local/dsh-session-deletion.
+ * Session deletion core for dsh-session-deletion.
  *
  * DSH's session-persistence seam is append-only and exposes no delete API.
  * This module removes the durable session directory directly, then removes

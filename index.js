@@ -1,5 +1,5 @@
 /**
- * Host half of @local/dsh-session-deletion.
+ * Host half of dsh-session-deletion.
  *
  * The Host owns the only state-changing entry point. The browser half posts
  * the confirmed session id to this owner-only route; the route uses the live
